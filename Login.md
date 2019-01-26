@@ -7,12 +7,13 @@ How to use:
 ```
 
 Component Tree:
-
+```
   Login
     `- LoginScreen 
     `- LoginHeader
     `- LoginBody
     `- LoginButtons
+```
 
 The component is build on 3 different secondary components: `LoginHeader`, `LoginBody`, `LoginButtons`
 The main component is `Login.LoginScreen` that includes all secondary components.
@@ -41,3 +42,7 @@ The main component is `Login.LoginScreen` that includes all secondary components
 | Prop | type |
 | --- | --- |
 | buttons | Array of React.Node `Buttons recommended`|
+
+###### LoginScreen
+
+Contains all props
