@@ -15,17 +15,17 @@ Component Tree:
     `- LoginButtons
 ```
 
-The component is build on 3 different secondary components: `LoginHeader`, `LoginBody`, `LoginButtons`
+The component is build on 3 different secondary components: `LoginHeader`, `LoginBody`, `LoginButtons`.
 The main component is `Login.LoginScreen` that includes all secondary components.
 
-##### Props: 
-###### LoginHeader
+## Props: 
+### LoginHeader
 
 | Prop | type |
 | --- | --- |
 | uri | String |
 
-###### LoginBody
+### LoginBody
 
 | Prop | type |
 | --- | --- |
@@ -37,12 +37,12 @@ The main component is `Login.LoginScreen` that includes all secondary components
 | onChangeEmail | Function `Required`|
 | onChangePassword | Function `Required`|
 
-###### LoginButtons
+### LoginButtons
 
 | Prop | type |
 | --- | --- |
 | buttons | Array of React.Node `Buttons recommended`|
 
-###### LoginScreen
+### LoginScreen
 
 Contains all props
