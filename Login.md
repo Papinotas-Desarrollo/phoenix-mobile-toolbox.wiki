@@ -23,7 +23,8 @@ The main component is `Login.LoginScreen` that includes all secondary components
 
 | Prop | type |
 | --- | --- |
-| uri | String |
+| source | require() |
+| headerStyle | StyleSheet |
 
 ### LoginBody
 
